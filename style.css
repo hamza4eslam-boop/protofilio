@@ -1,0 +1,148 @@
+:root {
+    --main-color: #3a6cf4;
+    --dark-color: #1a1a2e;
+    --card-color: #ffffff;
+    --text-color: #333333;
+    --bg-color: #f0f2ff;
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* ---------- Header ---------- */
+
+header {
+    background-color: var(--dark-color);
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--main-color);
+    text-decoration: none;
+}
+
+header .navigation a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+header .navigation a:hover {
+    color: var(--main-color);
+    text-decoration: underline;
+}
+
+/* ---------- Main Section ---------- */
+
+.main {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: var(--dark-color);
+}
+
+.main h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.main h1 span {
+    color: var(--main-color);
+    font-weight: normal;
+}
+
+.main p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #aaaaaa;
+}
+
+.main-btn {
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.main-btn:hover {
+    background-color: #2a5ce4;
+}
+
+.social-icon {
+    margin-top: 20px;
+}
+
+.social-icon a {
+    color: #aaaaaa;
+    margin: 0 10px;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.social-icon a:hover {
+    color: var(--main-color);
+}
+
+/* ---------- Section Titles ---------- */
+
+.title {
+    display: flex;
+    justify-content: center;
+    color: var(--main-color);
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+/* ---------- Cards ---------- */
+.content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: var(--card-color);
+    width: 340px;
+    box-shadow: 0 5px 25px rgba(1, 1, 1, 0.15);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+.card:hover {
+    transform: scale(1.1);
+}
+.card .icon {
+    color: var(--main-color);
+    font-size: 128px;
+    text-align: center;
+}
+.info {
+    text-align: center;
+}
+.info h3 {
+    color: var(--main-color);
+    font-size: 19px;
+    font-weight: 700;
+    margin: 10px 0;
+}
